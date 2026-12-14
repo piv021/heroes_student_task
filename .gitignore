@@ -1,0 +1,35 @@
+### IntelliJ IDEA ###
+out/*
+!out/artifacts/
+out/artifacts/*
+!out/artifacts/heroes_student_task_jar/
+out/artifacts/heroes_student_task_jar/*
+!out/artifacts/heroes_student_task_jar/heroes_student_task.jar
+.idea/workspace.xml
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
